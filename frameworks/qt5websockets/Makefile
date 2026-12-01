@@ -1,5 +1,5 @@
 include $(TOPDIR)/rules.mk
--include $(STAGING_DIR)/host/mk/qt-common.mk
+include ../qt5base/files/qt-common.mk
 
 PKG_NAME:=qt5websockets
 PKG_RELEASE:=1
@@ -8,8 +8,8 @@ PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://invent.kde.org/qt/qt/qtwebsockets.git
 PKG_SOURCE_BRANCH_REF:=kde/5.15
 PKG_SOURCE_DATE:=$(QTC_SOURCE_DATE)
-PKG_SOURCE_VERSION:=0f910acb737cefc889ce1088fc60d15bc18efe9c
-PKG_MIRROR_HASH:=c88ddb471b5bb6a3704656931f3f9d877d1cad8df6fa9430659f22a79eb73181
+PKG_SOURCE_VERSION:=10eb706b24aa05f4ee69c2f2fec99b21994dfe2b
+PKG_MIRROR_HASH:=0457f86e87fcffb551658630c7c90463f0659a4d367640c17bb117ebe3d88302
 
 PKG_VERSION:=$(QTC_VERSION).$(subst -,,$(PKG_SOURCE_DATE))~$(call version_abbrev,$(PKG_SOURCE_VERSION))
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
@@ -21,7 +21,7 @@ PKG_BUILD_DEPENDS:=qt5base
 
 include $(INCLUDE_DIR)/package.mk
 include $(INCLUDE_DIR)/nls.mk
--include $(STAGING_DIR)/host/mk/qmake.mk
+include ../qt5base/files/qmake.mk
 
 define Package/qt5websockets
   SECTION:=libs

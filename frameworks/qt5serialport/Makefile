@@ -1,5 +1,5 @@
 include $(TOPDIR)/rules.mk
--include $(STAGING_DIR)/host/mk/qt-common.mk
+include ../qt5base/files/qt-common.mk
 
 PKG_NAME:=qt5serialport
 PKG_RELEASE:=1
@@ -8,8 +8,8 @@ PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://invent.kde.org/qt/qt/qtserialport.git
 PKG_SOURCE_BRANCH_REF:=kde/5.15
 PKG_SOURCE_DATE:=$(QTC_SOURCE_DATE)
-PKG_SOURCE_VERSION:=b64a7eeda9b6a65b5ed01b1b40b07177f0aa4c0f
-PKG_MIRROR_HASH:=780403920fe09be0395a984562a0ac0a3296b1d59363b7e112b03cb54a602b51
+PKG_SOURCE_VERSION:=ca1f2486527e7acf87d466062c035845f9774573
+PKG_MIRROR_HASH:=7a3387b91967ffb2192e4e45b09fa02e44acb8a94fffa0f49a4d8327455209b1
 
 PKG_VERSION:=$(QTC_VERSION).$(subst -,,$(PKG_SOURCE_DATE))~$(call version_abbrev,$(PKG_SOURCE_VERSION))
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
@@ -21,7 +21,7 @@ PKG_BUILD_DEPENDS:=qt5base
 
 include $(INCLUDE_DIR)/package.mk
 include $(INCLUDE_DIR)/nls.mk
--include $(STAGING_DIR)/host/mk/qmake.mk
+include ../qt5base/files/qmake.mk
 
 define Package/qt5serialport
   SECTION:=libs

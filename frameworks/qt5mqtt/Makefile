@@ -1,5 +1,5 @@
 include $(TOPDIR)/rules.mk
--include $(STAGING_DIR)/host/mk/qt-common.mk
+include ../qt5base/files/qt-common.mk
 
 PKG_NAME:=qt5mqtt
 PKG_RELEASE:=1
@@ -9,7 +9,7 @@ PKG_SOURCE_URL:=https://invent.kde.org/qt/qt/qtmqtt.git
 PKG_SOURCE_BRANCH_REF:=5.15.2
 PKG_SOURCE_DATE:=$(QTC_SOURCE_DATE)
 PKG_SOURCE_VERSION:=cade213f562049400da81e60762400df68d7c56b
-PKG_MIRROR_HASH:=c287f04862183668888809ddfc93941eb48df1f66bcc5e6062fa90672f432def
+PKG_MIRROR_HASH:=1654e32b087360f2c3a850861464b9d754858129693bee372b5ef02dd2fd30e1
 
 PKG_VERSION:=5.15.2.$(subst -,,$(PKG_SOURCE_DATE))~$(call version_abbrev,$(PKG_SOURCE_VERSION))
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
@@ -21,7 +21,7 @@ PKG_BUILD_DEPENDS:=qt5base
 
 include $(INCLUDE_DIR)/package.mk
 include $(INCLUDE_DIR)/nls.mk
--include $(STAGING_DIR)/host/mk/qmake.mk
+include ../qt5base/files/qmake.mk
 
 define Package/qt5mqtt
   SECTION:=libs
