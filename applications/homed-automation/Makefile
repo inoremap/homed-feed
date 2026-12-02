@@ -1,13 +1,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=homed-automation
-PKG_VERSION:=2.3.3
+PKG_VERSION:=2.9.1
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/u236/homed-service-automation.git
 PKG_SOURCE_VERSION:=$(PKG_VERSION)
-PKG_MIRROR_HASH:=369041fb3fb428aab0c5fba318ec32c6cd47429006c2a87907d4f0ca11a138b0
+PKG_MIRROR_HASH:=fafb11755abb359de66fb851f2d24bb105275284addd9bd84ae5b96b1ed0e22c
 
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
 
@@ -25,7 +25,7 @@ include $(INCLUDE_DIR)/nls.mk
 define Package/homed-automation
   SECTION:=misc
   TITLE:=HOMEd Automation Service
-  URL:=https://wiki.homed.dev/page/Automation
+  URL:=https://wiki.homed.dev/automation/
   MAINTAINER:=inoremap <inoremap@middle.of.nowhere>
   DEPENDS:=+qt5base-core +qt5base-network +qt5mqtt +homed-common
 endef

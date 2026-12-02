@@ -1,13 +1,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=homed-web
-PKG_VERSION:=2.9.3
+PKG_VERSION:=2.25.2
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/u236/homed-service-web.git
 PKG_SOURCE_VERSION:=$(PKG_VERSION)
-PKG_MIRROR_HASH:=54cf1c28faf3f193c75f65ddf3ebdaee291ef395b921888fa59a01dce49e71a1
+PKG_MIRROR_HASH:=5e40ed274311efbf0e10db0ce8d5320f6b676ecde645ccbbb412234e991a8895
 
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
 
@@ -25,7 +25,7 @@ include $(INCLUDE_DIR)/nls.mk
 define Package/homed-web
   SECTION:=misc
   TITLE:=HOMEd Web Service
-  URL:=https://wiki.homed.dev/page/Web
+  URL:=https://wiki.homed.dev/web/
   MAINTAINER:=inoremap <inoremap@middle.of.nowhere>
   DEPENDS:=+qt5base-core +qt5base-network +qt5websockets +qt5mqtt +homed-common
 endef

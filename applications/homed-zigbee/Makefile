@@ -1,13 +1,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=homed-zigbee
-PKG_VERSION:=3.11.3
+PKG_VERSION:=3.16.4
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/u236/homed-service-zigbee.git
 PKG_SOURCE_VERSION:=$(PKG_VERSION)
-PKG_MIRROR_HASH:=2016e3d59e9f1054ac0aee3a496b8cadb8536b59b92537a3f9c58b5619f0a148
+PKG_MIRROR_HASH:=c8b051ae63dc9c80a03f2538cb46433e6aacbe5e923b2f44ccd1ff652ab8dd22
 
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
 
@@ -25,7 +25,7 @@ include $(INCLUDE_DIR)/nls.mk
 define Package/homed-zigbee
   SECTION:=misc
   TITLE:=HOMEd ZigBee Service
-  URL:=https://wiki.homed.dev/page/ZigBee
+  URL:=https://wiki.homed.dev/zigbee/
   MAINTAINER:=inoremap <inoremap@middle.of.nowhere>
   DEPENDS:=+qt5base-core +qt5serialport +qt5base-network +qt5mqtt +homed-common
 endef

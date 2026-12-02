@@ -1,13 +1,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=homed-recorder
-PKG_VERSION:=1.0.10
+PKG_VERSION:=1.4.0
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/u236/homed-service-recorder.git
 PKG_SOURCE_VERSION:=$(PKG_VERSION)
-PKG_MIRROR_HASH:=e7aa71b0f3bebde064c5601c69c2ead1e3d297d698f0d1504c6f786de8d025e3
+PKG_MIRROR_HASH:=ac5d37b497c25fe79ebd6c49fd557544e73e2f6f4c954825cf60c79e6ec31535
 
 PKG_SYS_NAME:=$(PKG_NAME)-$(PKG_VERSION)
 
@@ -25,7 +25,7 @@ include $(INCLUDE_DIR)/nls.mk
 define Package/homed-recorder
   SECTION:=misc
   TITLE:=HOMEd Recorder Service
-  URL:=https://wiki.homed.dev/page/Recorder
+  URL:=https://wiki.homed.dev/recorder/
   MAINTAINER:=inoremap <inoremap@middle.of.nowhere>
   DEPENDS:=+qt5base-core +qt5base-network +qt5base-sql +qt5base-plugin-sqldrivers-sqlite +qt5mqtt +homed-common
 endef
